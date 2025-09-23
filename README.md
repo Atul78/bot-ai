@@ -1,27 +1,125 @@
-# BOT AI - Chat Application with Fake AI Model
+# **BoatIt Documentation**
 
-![Screenshot of App](./src/assets/Screenshot1.png)
+## **Project Overview**
 
-## The App
+BoatIt is a React application that allows users to interact with a conversational Soul AI interface. The app provides a feature to view past conversations and submit feedback on specific conversations.
 
-**Crio Code-A-Thon Project:** Implementation of a React-based web application  where the user can chat with an AI model. 
+---
 
+## **File Structure**
 
-## Features:
--  The user is able to give some feedback at each stage of the conversation.
-- The user is able to like/dislike the AI model's answer using the thumbs up/thumbs down buttons. These buttons are hidden and float when the mouse hovers over the AI model's response.
-- The user is able to have multiple such conversations.
-- Once the user is done having that conversation, the chat gets saved. This chat can be revisited from a panel on the side/top bar.
-- A custom JSON file is used to mock AI model response which includes the response for a particular question.
+```
+/BOATIT
+├── node_modules/                # Dependencies installed by npm
+├── public/
+│   └── assets/                  # Static assets like images
+│   └── index.html               # Main HTML file
+├── src/
+│   ├── components/              # React components
+│   │   └── Feedbackform.jsx     # Feedback form component
+│   ├── db/                      # Database or mock data
+│   │   └── sampleData.js        # Sample conversation data
+│   ├── theme/                   # Styling and themes
+│   ├── App.css                  # Styles for App component
+│   ├── App.js                   # Main application component
+│   ├── index.css                # Global styles
+│   └── index.js                 # Main entry point for React app
+├── .gitignore                   # Git ignore file
+├── package-lock.json            # Lock file for npm dependencies
+├── package.json                 # Project dependencies and scripts
+└── README.md                    # Documentation file (this one)
+```
 
+---
 
-## Tech Used
+## **Core Features**
 
-`HTML`
-`CSS`
-`REACT JS`
+1. **Conversation History**:
+   - Displays previous chat records.
+   - Allows users to view and navigate through questions and answers.
+2. **Feedback System**:
+   - Users can provide feedback on specific answers.
+   - The feedback is stored and reflected in the conversation history.
 
+---
 
-- <a href="https://bot-ai-ecru.vercel.app/" target="_blank">Click here for demo</a>
+## **Dependencies**
 
-**Had fun building!** 🚀
+This project is built using the following dependencies:
+
+- `@emotion/react`: ^11.14.0
+- `@emotion/styled`: ^11.14.0
+- `@mui/icons-material`: ^6.1.10
+- `@mui/material`: ^6.1.10
+- `react`: ^18.3.1
+- `react-dom`: ^18.3.1
+- `react-redux`: ^9.1.2
+- `string-similarity`: ^4.0.4
+
+---
+
+## **Component Breakdown**
+
+### **1. App.js**
+
+The main React component that renders the entire application interface. It includes:
+
+- **State management**: Tracks state such as conversation history and feedback visibility.
+- **Conditional rendering**: Displays past conversations or the feedback form based on user interaction.
+
+### **2. Feedbackform.jsx**
+
+A modal component that enables users to provide additional feedback on a specific answer from the conversation history.
+
+#### Key Features:
+
+- **Feedback text area**: Allows users to write and submit feedback.
+- **Submission logic**: Updates the chat history with the new feedback and closes the feedback form.
+- **Styling**: Uses Material UI components to create a user-friendly modal interface.
+
+### **3. sampleData.js**
+
+Contains mock data used to simulate conversations in the app. It is used for testing and providing a source of data for rendering the past conversation history.
+
+---
+
+## **Usage**
+
+1. **Run the app**:
+
+   - Ensure dependencies are installed by running `npm install`.
+   - Start the application using `npm start`.
+
+2. **Provide Feedback**:
+   - Click on any conversation item to open the feedback form.
+   - Enter feedback and submit to update the conversation.
+
+---
+
+## **Running the Project Locally**
+
+1. Clone the repository:
+
+   ```bash
+   git clone  https://github.com/psbcg433/botai.git
+   cd boatit
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Run the app:
+   ```bash
+   npm start
+   ```
+
+---
+
+## **Future Improvements**
+
+- Add real-time chat features using websockets.
+- Implement user authentication for saving and accessing personal conversation history.
+- Improve UI/UX for a smoother experience.

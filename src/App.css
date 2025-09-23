@@ -1,9 +1,11 @@
-
-
-main{
-  width: 1280px;
-  max-width: 100vw;
-  height: 100vh;
-  margin: 0 auto;
-  display: flex;
+.feedback_container
+{
+    display: none;
 }
+
+.ai_reply:hover .feedback_container
+{
+    display: block;
+}
+
+
